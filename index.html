@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJ'S GAME STORE</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101b30;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #168cff;
+}
+
+header h1 {
+    color: #168cff;
+    font-size: 35px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.container h2 {
+    text-align: center;
+    color: #168cff;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.game {
+    background: #111d32;
+    border: 1px solid #243b5c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: translateY(-7px);
+    border-color: #168cff;
+    box-shadow: 0 5px 25px #168cff33;
+}
+
+.game img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 18px;
+}
+
+.info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #28d98b;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: block;
+    background: #168cff;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #0066cc;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    background: #101b30;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>RAJ'S GAME STORE</h1>
+    <p>Find Your Favourite Games Here!</p>
+</header>
+
+<div class="container">
+
+<h2>🔥 OUR GAMES</h2>
+
+<div class="games">
+
+    <div class="game">
+        <img src="https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg" alt="GTA 5 Legacy">
+        <div class="info">
+            <h3>GTA 5 LEGACY</h3>
+            <p>Open World Action Adventure</p>
+            <div class="price">₹500</div>
+            <a class="btn" href="https://discord.gg/ZdmGKQ3SN" target="_blank">ORDER NOW</a>
+        </div>
+    </div>
+
+    <div class="game">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg" alt="GTA 5 Enhanced">
+        <div class="info">
+            <h3>GTA 5 ENHANCED</h3>
+            <p>Enhanced Open World Experience</p>
+            <div class="price">₹1000</div>
+            <a class="btn" href="https://discord.gg/ZdmGKQ3SN" target="_blank">ORDER NOW</a>
+        </div>
+    </div>
+
+    <div class="game">
+        <img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" alt="Red Dead Redemption 2">
+        <div class="info">
+            <h3>RED DEAD REDEMPTION 2</h3>
+            <p>Epic Wild West Adventure</p>
+            <div class="price">₹650</div>
+            <a class="btn" href="https://discord.gg/ZdmGKQ3SN" target="_blank">ORDER NOW</a>
+        </div>
+    </div>
+
+    <div class="game">
+        <img src="https://cdn.akamai.steamstatic.com/steam/apps/2358720/header.jpg" alt="Black Myth Wukong">
+        <div class="info">
+            <h3>BLACK MYTH WUKONG</h3>
+            <p>Epic Action Adventure</p>
+            <div class="price">₹700</div>
+            <a class="btn" href="https://discord.gg/ZdmGKQ3SN" target="_blank">ORDER NOW</a>
+        </div>
+    </div>
+
+    <div class="game">
+        <img src="https://cdn.akamai.steamstatic.com/steam/apps/1551360/header.jpg" alt="Forza Horizon 5">
+        <div class="info">
+            <h3>FORZA HORIZON 5</h3>
+            <p>Open World Racing</p>
+            <div class="price">₹500</div>
+            <a class="btn" href="https://discord.gg/ZdmGKQ3SN" target="_blank">ORDER NOW</a>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<footer>
+    © 2026 RAJ'S GAME STORE | ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
